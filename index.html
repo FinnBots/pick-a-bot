@@ -611,6 +611,13 @@ body:not(.mode-paid) .app .facts{ display:block !important; }
 @keyframes fb-coach-in-at{ from{ transform:translateY(10px); } }
 @media (prefers-reduced-motion: reduce){ .fb-coach{ animation:none; transition:none; } }
 </style>
+<style id="fb-read">/* words that can be read, light and dark (check-contrast.js, 23 Dec 2026) */
+.tile .num{ color:#3e323a; }
+:root:not([data-theme="dark"]) .marketing-links a{ color:#2347c5; }
+:root:not([data-theme="dark"]) .tag{ color:#5f4c57; }
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]) .marketing-links a{ color:#9db9ff; } :root:not([data-theme="light"]) .tag{ color:#d9ced5; } :root:not([data-theme="light"]) .tile .num{ color:#3e323a; } :root:not([data-theme="light"]) .infobtn{ color:#f4eef2; } }
+:root[data-theme="dark"] .marketing-links a{ color:#9db9ff; } :root[data-theme="dark"] .tag{ color:#d9ced5; } :root[data-theme="dark"] .tile .num{ color:#3e323a; } :root[data-theme="dark"] .infobtn{ color:#f4eef2; }
+</style>
 </head>
 <body>
   <div class="wrap">
